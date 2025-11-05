@@ -51,8 +51,8 @@ Server runs on `http://localhost:3000`
 ```env
 PORT=3000
 NODE_ENV=development
-MONGODB_URI=mongodb://localhost:27017/parking-lot-db
-JWT_SECRET=your_secret_key
+MONGODB_URI=mongodb+srv://shrikant:<db_password>@parking-lot.vjev4uu.mongodb.net/?appName=parking-lot
+JWT_SECRET=my_secret_key
 ```
 
 ## Project Structure
